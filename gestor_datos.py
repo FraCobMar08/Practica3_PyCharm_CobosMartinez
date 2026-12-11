@@ -34,7 +34,7 @@ def calcular_estadisticas(lista_alumnos, matriz_notas):
         print(f"Alumno/a: {lista_alumnos[i]} - Media: {round(media, 2)}")
 
     print(f"\nTotal total_aprobados: {total_aprobados}")
-    print(f"Mejor expediente: {mejor_alumno} ({round(mejor_nota, 2)})")
+    print(f"Mejores expediente: {mejor_alumno} ({round(mejor_nota, 2)})")
 
 
 calcular_estadisticas(alumnos, notas)
